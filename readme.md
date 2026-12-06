@@ -1,7 +1,7 @@
 
 ## Overview
 This repository contains the R script, arranged datasets, regression tables, and convergence plots for Group 2's empirical replication of N. Gregory Mankiw, David Romer, and David N. Weil (1992), *"A Contribution to the Empirics of Economic Growth"* (*The Quarterly Journal of Economics*, 107(2), 407–437).
-
+ 
 The project replicates all benchmark regressions (Tables I–VI) and convergence scatterplots (Figure I) across the three cross-country samples (Non-oil, Intermediate, and OECD) for two timeframes:
 1. **Original Period (1960–1985):** Using the dataset from the Appendix of Mankiw, Romer, and Weil (1992).
 2. **Extended Period (1980–2019):** Using updated national accounts and demographic data compiled from Penn World Table 10.01 and the World Bank World Development Indicators (WDI).
